@@ -1,0 +1,25 @@
+# ======================
+# 你的数据地址（最重要）
+# ======================
+data_root: "E:\\seg_maxillary_data\\shapenet"  # 你数据集根目录 remote /root/autodl-tmp/data/shapenet
+train_file: "train.txt"                        # 训练列表
+test_file: "test.txt"                          # 测试列表
+class_file: "class_names.txt"                  # 类别名
+
+# ======================
+# DGCNN 固定统一参数
+# ======================
+num_points: 2048
+emb_dims: 1024
+k: 20
+num_classes: 2
+
+# ======================
+# 训练稳定配置
+# ======================
+batch_size: 8
+epochs: 100
+lr: 0.001
+dropout: 0.5
+eval: False
+device: cuda
