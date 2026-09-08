@@ -6,7 +6,7 @@ Channel-Gated Skip Module (CSM) for PointCNN-based dental segmentation, plus a u
 ## Key Results
 - ASD improved by 15.2%, HD95 improved by 16.8% on dental segmentation.
 - Seed-controlled training eliminates FPS variance in PointNet++ baseline.
-- Submitted to *Artificial Intelligence in Medicine* (Q1).
+- Submitted to *Biomedical Signal Processing and Control* (Q1).
 
 ## Repository Structure
 ```
